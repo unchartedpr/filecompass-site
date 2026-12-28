@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Privacy policy for File Compass, a file search app for Mac: what stays on your Mac and how to remove it.">
+<title>File Compass Privacy Policy</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1d1d1f;
+    --muted: #5c5c61;
+    --rule: #d9d9de;
+    --link: #0b57d0;
+    --box: #f5f5f7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1c1c1e;
+      --fg: #f2f2f4;
+      --muted: #a6a6ad;
+      --rule: #3a3a3e;
+      --link: #8ab4f8;
+      --box: #26262a;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 1rem 0 0.25rem; }
+  h2 { font-size: 1.25rem; line-height: 1.3; margin: 2.2rem 0 0.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1.05rem; line-height: 1.35; margin: 1.5rem 0 0.3rem; }
+  p, ul, ol { margin: 0.6rem 0; }
+  ul, ol { padding-left: 1.4rem; }
+  li { margin: 0.3rem 0; }
+  a { color: var(--link); }
+  code { font: 0.9em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--box); padding: 0.1em 0.3em; border-radius: 4px; overflow-wrap: anywhere; }
+  .meta { color: var(--muted); margin: 0; }
+  .box { background: var(--box); border-radius: 10px; padding: 0.9rem 1.1rem; margin: 1.2rem 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>File Compass Privacy Policy</h1>
+<p class="meta">Effective date: December 28, 2026</p>
+<p class="meta">Controller: Marcel Cervoni</p>
+
+<div class="box">
+<p><strong>In short.</strong> File Compass does not collect your data. The App Store version has no network permission. Your files, searches and the index stay on your Mac. There are no accounts, no ads and no analytics.</p>
+</div>
+
+<h2>1. Who is responsible</h2>
+<p>File Compass is a macOS app published by Marcel Cervoni, an individual, who is the controller for this policy. Contact: <a href="mailto:mcervoni@techlanes.io">mcervoni@techlanes.io</a>. This policy covers the App Store version.</p>
+
+<h2>2. Data collected</h2>
+<p>None. The app does not send your files, file names, searches, settings or usage information to Marcel Cervoni or anyone else. Apple's optional reports are described in section 8.</p>
+
+<h2>3. No network access</h2>
+<p>The app runs in the macOS App Sandbox without the network permission. It downloads nothing while you use it; the language model used for meaning search is built in.</p>
+
+<h2>4. Files and folders</h2>
+<p>You choose what File Compass searches: either folders you add one by one, or your home folder except folders you exclude. It reads nothing until you have chosen it in the standard macOS window. With the home folder, it always skips your Library folder, hidden files, app packages and developer folders: their contents are not read, though the name of a skipped item itself may be noted and found by name. iCloud Drive, drives and outside folders are included only if you add them, and macOS may refuse some folders. If you keep your Desktop and Documents folders in iCloud, they still count as part of your home folder. Folders you exclude are not opened, though the excluded folder's own name is listed in the app's Coverage view. An exclusion follows the folder's path, so exclude a folder again after you rename or move it. It also reads a list file when you choose one for "Look Up a List". Its access to your files is read-only. It does not change, move or delete them. Text in images and scanned pages is recognised on your Mac with Apple's Vision framework.</p>
+
+<h2>5. What is stored on your Mac</h2>
+<ul>
+<li><strong>The index.</strong> Folder and file paths, names, sizes and dates, text taken from your files (including recognised text), and numeric representations of that text used for meaning search. It is kept in the app's private container. It contains the text of your documents, so treat it like the documents. FileVault encrypts your disk; backups such as Time Machine may copy it.</li>
+<li><strong>Folder permissions.</strong> For each folder you choose, including your home folder, the app saves the permission macOS gave it, so that it can read the folder again after you reopen the app; removing the folder or erasing all data removes it.</li>
+<li><strong>Settings.</strong> Your choices, in the app's preferences. The list of folders you excluded is kept in the index, with a copy in the preferences. The preferences also hold a random key used for the codes in the system log (below).</li>
+<li><strong>Reading record.</strong> A small file notes which files are being read, or were set aside because reading them failed to finish. It identifies them by numbers, sizes and dates, not by name.</li>
+<li><strong>Lists.</strong> Lists you look up and their results are not stored by the app.</li>
+<li><strong>System log.</strong> Short technical messages (events, counts, durations, error codes) in the macOS system log. A message about a file may include a short code made from its path with the random key, not the path itself. The messages do not contain file names, paths, document text or searches. macOS decides how long they are kept.</li>
+</ul>
+
+<h2>6. Removing data</h2>
+<ul>
+<li>Remove a folder, or exclude one, and File Compass stops finding what is in it at once. The text stored from it is then deleted from the index.</li>
+<li>Switch from the home folder back to chosen folders, and the same happens to what was stored from your home folder.</li>
+<li>If the stored text cannot be deleted right away, it stays in the index file, where File Compass does not search it. The app tries again later, for example when it next opens.</li>
+<li>"Erase All File Compass Data…" in Settings deletes the index and saved folder permissions and resets settings. It does not clear the macOS system log or copies in your backups.</li>
+<li>After a single file is changed or deleted, some of its old words can remain inside the index file until the database reorganises it. Use "Erase All File Compass Data…" if you need the text gone.</li>
+</ul>
+<p>Use "Erase All File Compass Data…" before you delete the app.</p>
+
+<h2>7. Actions you take</h2>
+<p>When you open a file, reveal it in Finder, preview it, copy its path or your lookup results, or drag it to another app, that app or macOS handles it from there.</p>
+<p>The app has a "Privacy Policy" link in Settings, under "About and privacy", and in the Help menu. Choosing it asks your browser to open this page. The browser loads the page, not the app, and the web host may process ordinary visit data, such as your IP address. These pages set no cookies and load no scripts, fonts or trackers.</p>
+
+<h2>8. Apple's optional crash and usage reports</h2>
+<p>If you allow sharing with app developers in macOS, Apple may give the developer crash reports and usage data about this app. Apple handles this under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. File Compass contains no code of its own for this.</p>
+
+<h2>9. Third-party components</h2>
+<p>The app contains no third-party software libraries or analytics kits. It includes the bge-small-en-v1.5 language model (MIT licence), which runs on your Mac.</p>
+
+<h2>10. Children</h2>
+<p>File Compass collects no personal information from anyone, including children.</p>
+
+<h2>11. Your rights</h2>
+<p>The app itself gives Marcel Cervoni no personal data about you, so there is nothing on a server to access, correct or delete. If you write to the support address, your message and address are used to answer you. You can ask for them to be deleted.</p>
+
+<h2>12. Changes and contact</h2>
+<p>If the app changes in a way that affects privacy, this page will be updated with a new effective date. Questions: <a href="mailto:mcervoni@techlanes.io">mcervoni@techlanes.io</a>.</p>
+
+<p><a href="index.html">Support</a></p>
+</main>
+</body>
+</html>
