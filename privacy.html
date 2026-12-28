@@ -66,11 +66,11 @@
 <p>The app runs in the macOS App Sandbox without the network permission. It downloads nothing while you use it; the language model used for meaning search is built in.</p>
 
 <h2>4. Files and folders</h2>
-<p>You choose what File Compass searches: either folders you add one by one, or your home folder except folders you exclude. It reads nothing until you have chosen it in the standard macOS window. With the home folder, it always skips your Library folder, hidden files, app packages and developer folders: their contents are not read, though the name of a skipped item itself may be noted and found by name. iCloud Drive, drives and outside folders are included only if you add them, and macOS may refuse some folders. If you keep your Desktop and Documents folders in iCloud, they still count as part of your home folder. Folders you exclude are not opened, though the excluded folder's own name is listed in the app's Coverage view. An exclusion follows the folder's path, so exclude a folder again after you rename or move it. It also reads a list file when you choose one for "Look Up a List". Its access to your files is read-only. It does not change, move or delete them. Text in images and scanned pages is recognised on your Mac with Apple's Vision framework.</p>
+<p>You choose what File Compass searches: either folders you add one by one, or your home folder except folders you exclude. It reads nothing until you have chosen it in the standard macOS window. With the home folder, it always skips your Library folder, hidden files, app packages and developer folders: their contents are not read, though the name of a skipped item itself may be noted and found by name. iCloud Drive, drives and outside folders are included only if you add them, and macOS may refuse some folders. If you keep your Desktop and Documents folders in iCloud, they still count as part of your home folder. Folders you exclude are not opened, though the excluded folder's own name is listed in the app's Coverage view. An exclusion follows the folder's path, so exclude a folder again after you rename or move it. It also reads a list file when you choose one for "Look Up a List". Its access to your files is read-only. It does not change, move or delete them. Text in images and scanned pages is recognized on your Mac with Apple's Vision framework.</p>
 
 <h2>5. What is stored on your Mac</h2>
 <ul>
-<li><strong>The index.</strong> Folder and file paths, names, sizes and dates, text taken from your files (including recognised text), and numeric representations of that text used for meaning search. It is kept in the app's private container. It contains the text of your documents, so treat it like the documents. FileVault encrypts your disk; backups such as Time Machine may copy it.</li>
+<li><strong>The index.</strong> Folder and file paths, names, sizes and dates, text taken from your files (including recognized text), and numeric representations of that text used for meaning search. It is kept in the app's private container. It contains the text of your documents, so treat it like the documents. FileVault encrypts your disk; backups such as Time Machine may copy it.</li>
 <li><strong>Folder permissions.</strong> For each folder you choose, including your home folder, the app saves the permission macOS gave it, so that it can read the folder again after you reopen the app; removing the folder or erasing all data removes it.</li>
 <li><strong>Settings.</strong> Your choices, in the app's preferences. The list of folders you excluded is kept in the index, with a copy in the preferences. The preferences also hold a random key used for the codes in the system log (below).</li>
 <li><strong>Reading record.</strong> A small file notes which files are being read, or were set aside because reading them failed to finish. It identifies them by numbers, sizes and dates, not by name.</li>
@@ -84,7 +84,7 @@
 <li>Switch from the home folder back to chosen folders, and the same happens to what was stored from your home folder.</li>
 <li>If the stored text cannot be deleted right away, it stays in the index file, where File Compass does not search it. The app tries again later, for example when it next opens.</li>
 <li>"Erase All File Compass Data…" in Settings deletes the index and saved folder permissions and resets settings. It does not clear the macOS system log or copies in your backups.</li>
-<li>After a single file is changed or deleted, some of its old words can remain inside the index file until the database reorganises it. Use "Erase All File Compass Data…" if you need the text gone.</li>
+<li>After a single file is changed or deleted, some of its old words can remain inside the index file until the database reorganizes it. Use "Erase All File Compass Data…" if you need the text gone.</li>
 </ul>
 <p>Use "Erase All File Compass Data…" before you delete the app.</p>
 
@@ -96,7 +96,7 @@
 <p>If you allow sharing with app developers in macOS, Apple may give the developer crash reports and usage data about this app. Apple handles this under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. File Compass contains no code of its own for this.</p>
 
 <h2>9. Third-party components</h2>
-<p>The app contains no third-party software libraries or analytics kits. It includes the bge-small-en-v1.5 language model (MIT licence), which runs on your Mac.</p>
+<p>The app contains no third-party software libraries or analytics kits. It includes the bge-small-en-v1.5 language model (MIT license), which runs on your Mac.</p>
 
 <h2>10. Children</h2>
 <p>File Compass collects no personal information from anyone, including children.</p>
